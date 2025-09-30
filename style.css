@@ -1,0 +1,11 @@
+.calculator {
+  width: 300px;
+  border-radius: 15px;
+}
+
+.result {
+  background: #f8f9fa;
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  height: 60px;
+}
